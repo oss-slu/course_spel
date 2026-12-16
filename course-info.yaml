@@ -1,7 +1,7 @@
 # Course Information - Software Product Engineering Leadership (SPEL)
 # Formerly Developing Open Source Software Products (DOSSP).
-# The repository name remains course_dossp until the semester break; see
-# ~working/reports/fall-2026-course-content-audit-260818.md for rename scope.
+# The repository was renamed from course_dossp to course_spel on 2026-12-15;
+# GitHub forwards the old name, so existing clones and links keep working.
 # This file contains the configuration for spinning up a new course instance
 course:
   display_title: "Software Product Engineering Leadership"
@@ -38,7 +38,7 @@ canvas:
 github:
   organization: "oss-slu"
   existing_repo:
-    - "oss-slu/course_dossp"
+    - "oss-slu/course_spel"
     - "oss-slu/course_capstone"
     - "oss-slu/handbook_tech_lead"
     - "oss-slu/handbook_developer"
