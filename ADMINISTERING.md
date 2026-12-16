@@ -1,6 +1,6 @@
-# Administering the DOSSP Course
+# Administering the SPEL Course
 
-This document covers how to create and configure new instances of the Developing Open Source Software Products course.
+This document covers how to create and configure new instances of the Software Product Engineering Leadership (SPEL) course, formerly Developing Open Source Software Products (DOSSP).
 
 ## Directory Structure
 

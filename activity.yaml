@@ -4,7 +4,8 @@
 # the codehort. `provision_manifest.yaml` is Spring 2026 (course 89519);
 # Fall 2026 is course 97306.
 #
-# SPEL was formerly DOSSP, which is why the directory is named course_dossp.
+# SPEL was formerly DOSSP. The repository was renamed from course_dossp to
+# course_spel on 2026-12-15; GitHub forwards the old name.
 
 activity:
   kind: course
