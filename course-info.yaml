@@ -1,5 +1,8 @@
 # Course Information - Software Product Engineering Leadership (SPEL)
-# Formerly Developing Open Source Software Products (DOSSP).
+# Formerly Developing Open Source Software Products (DOSSP). The course was
+# renamed in July 2026, after the Fall 2026 instance already existed in Canvas;
+# the repository kept its old name until that semester ended, to avoid confusing
+# students mid-term.
 # The repository was renamed from course_dossp to course_spel on 2026-12-15;
 # GitHub forwards the old name, so existing clones and links keep working.
 # This file contains the configuration for spinning up a new course instance
